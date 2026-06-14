@@ -25,6 +25,7 @@ export function PageHero({
     >
       {variant === "gradient" ? (
         <>
+          <div className="pointer-events-none absolute inset-0 hero-dots" />
           <div className="pointer-events-none absolute -left-32 top-0 size-[420px] rounded-full bg-white/10 blur-3xl" />
           <div className="pointer-events-none absolute -right-20 bottom-0 size-[320px] rounded-full bg-kynd-plum/20 blur-3xl" />
         </>

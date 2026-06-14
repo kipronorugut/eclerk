@@ -41,7 +41,7 @@ export function ServiceCard({
     return (
       <article
         className={cn(
-          "group flex h-full flex-col rounded-kynd-md p-8 transition-transform duration-300 hover:-translate-y-1",
+          "group flex h-full flex-col rounded-kynd-md p-8 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft",
           toneClasses[tone],
           tone === "coral" ? "text-white" : "text-kynd-charcoal",
         )}

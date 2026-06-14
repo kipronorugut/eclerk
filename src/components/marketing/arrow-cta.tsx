@@ -20,7 +20,7 @@ export function ArrowCta({ href, children, className, light = true }: ArrowCtaPr
         className,
       )}
     >
-      <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-kynd-plum">
+      <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-kynd-plum shadow-sm transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
         <ArrowUpRight className="size-[18px] text-white" strokeWidth={1.75} />
       </span>
       <span>{children}</span>

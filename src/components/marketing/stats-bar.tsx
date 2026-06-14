@@ -33,9 +33,9 @@ export function StatsBar() {
         <StaggerGrid className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((stat) => (
             <StaggerItem key={stat.label}>
-              <div className="rounded-kynd-md bg-white p-6 shadow-kynd-card ring-1 ring-black/[0.04]">
-                <div className="flex size-10 items-center justify-center rounded-md bg-kynd-plum/10 text-kynd-plum">
-                  <stat.icon className="size-5" strokeWidth={1.5} />
+              <div className="group rounded-kynd-md bg-white p-6 shadow-kynd-card ring-1 ring-black/[0.04] transition-shadow duration-200 hover:shadow-soft">
+                <div className="flex size-10 items-center justify-center rounded-md bg-kynd-plum/10 text-kynd-plum transition-colors duration-200 group-hover:bg-kynd-plum/15">
+                  <stat.icon className="size-5 transition-transform duration-200 group-hover:scale-110" strokeWidth={1.5} />
                 </div>
                 <p className="mt-4 font-display text-xl text-kynd-charcoal">{stat.label}</p>
                 <p className="mt-1.5 text-sm leading-relaxed text-kynd-grey">{stat.detail}</p>

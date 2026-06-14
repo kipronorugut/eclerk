@@ -16,11 +16,15 @@ const trustedBy = [
 export function LandingHero() {
   return (
     <section className="relative kynd-hero min-h-[92vh] overflow-hidden">
+      {/* Dot grid pattern */}
+      <div className="pointer-events-none absolute inset-0 hero-dots" />
+
       {/* Organic background shapes */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -left-[10%] top-[15%] size-[480px] rounded-full bg-white/10 blur-3xl" />
-        <div className="absolute -right-[5%] bottom-[10%] size-[380px] rounded-full bg-kynd-plum/25 blur-3xl" />
-        <div className="absolute left-[40%] top-[5%] size-[200px] rounded-full bg-kynd-peach/20 blur-2xl" />
+        <div className="absolute -left-[10%] top-[15%] size-[520px] rounded-full bg-white/12 blur-3xl" />
+        <div className="absolute -right-[5%] bottom-[5%] size-[440px] rounded-full bg-kynd-plum/30 blur-3xl" />
+        <div className="absolute left-[38%] top-[3%] size-[260px] rounded-full bg-kynd-peach/18 blur-2xl" />
+        <div className="absolute right-[20%] top-[50%] size-[180px] rounded-full bg-white/8 blur-2xl" />
       </div>
 
       <div className="kynd-container relative grid gap-14 px-6 pb-16 pt-28 sm:px-8 lg:grid-cols-[42%_58%] lg:items-center lg:gap-12 lg:px-20 lg:pb-24 lg:pt-32">
@@ -109,6 +113,12 @@ export function LandingHero() {
                     <p className="mt-1 font-display text-lg text-kynd-charcoal">{item.value}</p>
                   </div>
                 ))}
+              </div>
+
+              <div className="mt-4">
+                <div className="h-1.5 overflow-hidden rounded-full bg-black/[0.05]">
+                  <div className="progress-fill h-full w-[68%] rounded-full" />
+                </div>
               </div>
 
               <dl className="mt-6 divide-y divide-border text-sm">

@@ -122,7 +122,7 @@ export function MarketingNav({ variant = "default" }: { variant?: "default" | "h
 
 export function MarketingFooter() {
   return (
-    <footer className="bg-kynd-plum text-white">
+    <footer className="relative bg-kynd-plum text-white before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent">
       <div className="kynd-container px-6 py-16 sm:px-8 lg:px-20 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr]">
           <div>
@@ -202,7 +202,10 @@ export function SectionHeading({
     <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div className="max-w-2xl space-y-3">
         {eyebrow ? (
-          <p className={cn("kynd-eyebrow", light && "!text-white/90")}>{eyebrow}</p>
+          <div className="flex items-center gap-2.5">
+            <span className={cn("block size-1.5 rounded-full", light ? "bg-white/60" : "bg-kynd-coral")} />
+            <p className={cn("kynd-eyebrow", light && "!text-white/90")}>{eyebrow}</p>
+          </div>
         ) : null}
         <h2
           className={cn(

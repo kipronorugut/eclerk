@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { Check } from "lucide-react";
@@ -105,10 +105,14 @@ export function TrustQuoteSection() {
         <FadeInView>
           <div className="relative overflow-hidden rounded-2xl bg-kynd-plum px-8 py-14 sm:px-14 sm:py-16">
             <div className="pointer-events-none absolute -right-16 top-0 size-64 rounded-full bg-kynd-coral/20 blur-3xl" />
+            <div className="pointer-events-none absolute -left-8 bottom-0 size-48 rounded-full bg-kynd-plum/50 blur-2xl" />
             <blockquote className="relative max-w-3xl">
-              <p className="font-display text-[clamp(1.5rem,3vw,2rem)] leading-snug text-white">
-                “Internal notes stay internal. Client updates stay client-safe.{" "}
-                <em className="text-white/90">Every action is logged.</em>”
+              <div className="pointer-events-none absolute -left-3 -top-10 select-none font-display text-[9rem] leading-none text-white/10" aria-hidden="true">
+                {'"'}
+              </div>
+              <p className="relative font-display text-[clamp(1.5rem,3vw,2rem)] leading-snug text-white">
+                Internal notes stay internal. Client updates stay client-safe.{" "}
+                <em className="text-white/90">Every action is logged.</em>
               </p>
               <footer className="mt-8 flex items-center gap-4">
                 <div className="size-11 rounded-full bg-kynd-coral/30 ring-2 ring-white/20" />

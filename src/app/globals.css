@@ -8,6 +8,14 @@
   .text-balance {
     text-wrap: balance;
   }
+  .hero-dots {
+    background-image: radial-gradient(circle at 1.5px 1.5px, rgba(255, 255, 255, 0.14) 1.5px, transparent 0);
+    background-size: 28px 28px;
+  }
+  .cream-dots {
+    background-image: radial-gradient(circle at 1px 1px, rgba(88, 38, 70, 0.07) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
 }
 
 @layer base {
@@ -34,7 +42,7 @@
     --kynd-sage: #d5dab5;
     --kynd-teal: #83b4ba;
     --kynd-white: #ffffff;
-    --gradient-hero: linear-gradient(135deg, #e8947c 0%, #c97b8c 100%);
+    --gradient-hero: linear-gradient(150deg, #7a2e60 0%, #a84b72 22%, #c97b8c 48%, #da756c 72%, #e8977f 100%);
 
     /* ── shadcn semantic mapping ── */
     --background: #faf9f5;
@@ -154,7 +162,7 @@
   }
 
   .btn-kynd-primary {
-    background: var(--kynd-plum);
+    background: linear-gradient(145deg, #6b2d56, #582646);
     color: var(--kynd-white);
     font-family: var(--font-body), system-ui, sans-serif;
     font-size: 15px;
@@ -167,10 +175,13 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: opacity 0.2s;
+    transition: all 0.2s;
+    box-shadow: 0 1px 3px rgba(88, 38, 70, 0.25), 0 4px 12px rgba(88, 38, 70, 0.15);
   }
   .btn-kynd-primary:hover {
-    opacity: 0.88;
+    background: linear-gradient(145deg, #7a3460, #6b2d56);
+    box-shadow: 0 2px 6px rgba(88, 38, 70, 0.3), 0 8px 20px rgba(88, 38, 70, 0.2);
+    transform: translateY(-1px);
   }
 
   .btn-kynd-ghost {
@@ -230,5 +241,9 @@
     letter-spacing: 4px;
     font-weight: 400;
     text-decoration: none;
+  }
+
+  .progress-fill {
+    background: linear-gradient(90deg, var(--kynd-plum), var(--kynd-coral));
   }
 }

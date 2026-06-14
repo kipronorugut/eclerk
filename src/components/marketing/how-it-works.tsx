@@ -64,12 +64,14 @@ export function HowItWorksSection() {
         <StaggerGrid className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {steps.map((step, idx) => (
             <StaggerItem key={step.title}>
-              <div className="group relative h-full rounded-kynd-md border border-border/80 bg-kynd-cream/50 p-7 transition-colors hover:border-kynd-coral/30 hover:bg-white">
+              <div className="group relative h-full overflow-hidden rounded-kynd-md border border-border/80 bg-kynd-cream/50 p-7 transition-all duration-200 hover:border-kynd-coral/40 hover:bg-white hover:shadow-lift">
+                {/* Left accent bar */}
+                <div className="absolute left-0 top-0 h-full w-0.5 bg-kynd-coral/0 transition-all duration-300 group-hover:bg-kynd-coral/70" />
                 <div className="flex items-start justify-between gap-4">
-                  <div className="flex size-11 items-center justify-center rounded-md bg-kynd-coral/15 text-kynd-coral">
+                  <div className="flex size-11 items-center justify-center rounded-md bg-kynd-coral/15 text-kynd-coral transition-colors group-hover:bg-kynd-coral/20">
                     <step.icon className="size-5" strokeWidth={1.5} />
                   </div>
-                  <span className="font-label text-eyebrow tabular-nums text-kynd-mauve">
+                  <span className="flex size-7 items-center justify-center rounded-full bg-kynd-plum text-[11px] font-medium text-white tabular-nums">
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                 </div>
